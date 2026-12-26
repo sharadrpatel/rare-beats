@@ -1,0 +1,8 @@
+gentle                   diffusion  mean gap 0.27  LAFB QRS axis -39.74 (training -58.32); IRBBB R wave in V1 0.18 (training 0.23); LVH Sokolow-Lyon voltage 2.60 (training 3.46)
+gentle                   gan        mean gap 0.41  LAFB QRS axis -37.26 (training -58.32); IRBBB R wave in V1 0.15 (training 0.23); LVH Sokolow-Lyon voltage 3.95 (training 3.46)
+more new data            diffusion  mean gap 0.24  LAFB QRS axis -46.87 (training -58.32); IRBBB R wave in V1 0.18 (training 0.23); LVH Sokolow-Lyon voltage 2.78 (training 3.46)
+more new data            gan        mean gap 0.27  LAFB QRS axis -41.75 (training -58.32); IRBBB R wave in V1 0.16 (training 0.23); LVH Sokolow-Lyon voltage 3.56 (training 3.46)
++ fast condition input   diffusion  mean gap 0.23  LAFB QRS axis -58.19 (training -58.32); IRBBB R wave in V1 0.21 (training 0.23); LVH Sokolow-Lyon voltage 3.04 (training 3.46)
++ fast condition input   gan        mean gap 0.32  LAFB QRS axis -60.44 (training -58.32); IRBBB R wave in V1 0.20 (training 0.23); LVH Sokolow-Lyon voltage 3.71 (training 3.46)
++ longer                 diffusion  mean gap 0.24  LAFB QRS axis -59.55 (training -58.32); IRBBB R wave in V1 0.25 (training 0.23); LVH Sokolow-Lyon voltage 3.47 (training 3.46)
++ longer                 gan        mean gap 0.35  LAFB QRS axis -53.57 (training -58.32); IRBBB R wave in V1 0.20 (training 0.23); LVH Sokolow-Lyon voltage 3.84 (training 3.46)
